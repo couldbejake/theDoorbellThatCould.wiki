@@ -1,11 +1,10 @@
-Welcome to the theDoorbellThatCould wiki!
+![logo](https://i.imgur.com/aGICZEF.png)Create your own **retro-fitted £30 ringing doorbell using a Raspberry Pi** and an **old webcam**. The application is based around fswebcam, along with a PHP, Python and the free online application PUSHED. Follow **Setup** to install the application. If you have any questions or bugs to report, feel free to post them in the Issues tab.
 
-This application aims to provide users with a picture every time someone presses your doorbell.
+### Prerequisites
 
-This application requires the following dependencies:
-- **A Raspberry Pi 2/3** (a, b, b+)**.
-- **An Ethernet connection** (or optionally a WiFi connection)**.
-- **A resistor of value 1k ohm** (depending on your doorbell setup)**.
+- A **Raspberry Pi 2/3** (a, b, b+) .
+- An **old webcam**.
+- (Optional) A **Resistor of 1k-5k ohms** (depending on your doorbell).
 
 #Setup
 
