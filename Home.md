@@ -15,9 +15,9 @@ In our setup we use an button that's integrated into the shoe cupboard to take a
 Privacy is a big concern, so we've decided only to take pictures when the doorbell is pressed, furthurmore if you are using a Raspberry Pi Supported webcam, the light will turn on when taking an image.
 
 This application requires the following dependencies:
-- A Raspberry Pi 2/3 (a, b, b+)
-- An Ethernet connection (or optionally a WiFi connection)
-- A resistor of value 1k ohms (depending on your doorbell setup)
+- **A Raspberry Pi 2/3** (a, b, b+)
+- **An Ethernet connection** (or optionally a WiFi connection)
+- **A resistor of value 1k ohm** (depending on your doorbell setup)
 
 Setup
 
