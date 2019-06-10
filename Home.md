@@ -36,10 +36,15 @@ Step 4) Optional create a CRONTAB job to automatically restart the script.
 
 Step 5) Install Python 3.7, using the following
 `wget https://www.python.org/ftp/python/3.7.0/Python-3.7.0.tar.xz`
+
 `tar xf Python-3.7.0.tar.xz`
+
 `cd Python-3.7.0`
+
 `./configure`
+
 `make -j 4`
+
 `sudo make altinstall`
 
 Step 5) Setup a PUSHED account (this application will send a notification to the channel you create)
