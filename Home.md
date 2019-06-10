@@ -5,6 +5,8 @@ Doorbell image alerts using the Raspberry Pi, and a bit of handy work. The appli
 ## Prerequisites
 
 - A **Raspberry Pi 2/3** (a, b, b+) .
+- An **SD card**.
+- An **SD card reader**.
 - An **old webcam**.
 - (Optional) A **Resistor of 1k-5k ohms** (depending on your doorbell).
 
