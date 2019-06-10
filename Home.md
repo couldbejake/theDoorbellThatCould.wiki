@@ -3,9 +3,9 @@ Welcome to the theDoorbellThatCould wiki!
 This application aims to provide users with a picture every time someone presses your doorbell.
 
 This application requires the following dependencies:
-- **A Raspberry Pi 2/3** (a, b, b+)
-- **An Ethernet connection** (or optionally a WiFi connection)
-- **A resistor of value 1k ohm** (depending on your doorbell setup)
+- **A Raspberry Pi 2/3** (a, b, b+)**.
+- **An Ethernet connection** (or optionally a WiFi connection)**.
+- **A resistor of value 1k ohm** (depending on your doorbell setup)**.
 
 Setup
 
