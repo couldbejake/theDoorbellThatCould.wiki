@@ -1,18 +1,6 @@
 Welcome to the theDoorbellThatCould wiki!
 
-The aim of this application is to:
-- Alert users in channel to the doorbell ringing.
-- Provide users with a picture of the doorbell ringer.
-- Provide a gallery of the people who have rung the doorbell.
-- Randomized messages for the same action.
-
-We also plan on adding all suggestions, add them as an issue.
-
-On the application layer the events are comepletely customizable, allowing for notifications if a button is pressed for example.
-
-In our setup we use an button that's integrated into the shoe cupboard to take a picture in the case that someone we don't know is outside (or in an emergency situation).
-
-Privacy is a big concern, so we've decided only to take pictures when the doorbell is pressed, furthurmore if you are using a Raspberry Pi Supported webcam, the light will turn on when taking an image.
+This application aims to provide users with a picture every time someone presses your doorbell.
 
 This application requires the following dependencies:
 - **A Raspberry Pi 2/3** (a, b, b+)
