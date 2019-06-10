@@ -1,4 +1,4 @@
-![logo](https://i.imgur.com/aGICZEF.png)Create your own **retro-fitted £30 ringing doorbell using a Raspberry Pi** and an **old webcam**. The application is based around fswebcam, along with a PHP, Python and the free online application PUSHED. Follow **Setup** to install the application. If you have any questions or bugs to report, feel free to post them in the Issues tab.
+![logo](https://i.imgur.com/aGICZEF.png) Doorbell image alerts using the Raspberry Pi, and a bit of handy work. The application is based around fswebcam, along with a PHP, Python and the phone messaging service 'PUSHED'. Follow **Setup** to install the application. Should you have any questions or bugs to report, feel free to post them in the Issues tab, or contact me via GitHub.
 
 ### Prerequisites
 
