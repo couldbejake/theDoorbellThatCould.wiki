@@ -2,18 +2,20 @@
 
 Doorbell image alerts using the Raspberry Pi, and a bit of handy work. The application is based around fswebcam, along with a PHP, Python and the phone messaging service 'PUSHED'. Follow **Setup** to install the application. Should you have any questions or bugs to report, feel free to post them in the Issues tab, or contact me via GitHub.
 
-### Prerequisites
+## Prerequisites
 
 - A **Raspberry Pi 2/3** (a, b, b+) .
 - An **old webcam**.
 - (Optional) A **Resistor of 1k-5k ohms** (depending on your doorbell).
 
-#Setup
-
 ## Step 1  
 Flash your Raspberry Pi with either **Raspbian Stretch** or **Raspbian Stretch lite**.
-
-
+1. Download [Etcher](https://www.balena.io/etcher/), an application for formatting SD cards.
+2. Download either Raspbian Stretch with desktop or Raspbian Stretch Lite from [raspberrypi.org](https://www.raspberrypi.org/downloads/raspbian/).
+3. Unzip the downloaded file onto your local computer.
+4. Run etcher, select your downloaded .img/.iso and select the SD card you want to run your Raspberry Pi off.
+5. Double check your selections and press 'Flash!' to continue writing to the SD card.
+6. Go brew yourself a coffee, you deserve it!
 
 ## Step 2
 
