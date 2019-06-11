@@ -10,6 +10,8 @@ Doorbell image alerts using the Raspberry Pi, and a bit of handy work. The appli
 - An **old webcam**.
 - (Optional) A protection **resistor of 1k-5k ohms** (depending on your doorbell).
 
+## More information coming soon
+
 ## Step 1  
 Flash your Raspberry Pi with either **Raspbian Stretch** or **Raspbian Stretch lite**.
 1. Download [Etcher](https://www.balena.io/etcher/), an application for formatting SD cards.
