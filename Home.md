@@ -23,12 +23,15 @@ Flash your Raspberry Pi with either **Raspbian Stretch** or **Raspbian Stretch l
 
 ## Step 2
 
-Install apache web server and PHP 6.0+
-
-Reference: Use this guide to help you setup apache, and PHP:
-https://howtoraspberrypi.com/how-to-install-web-server-raspberry-pi-lamp/
+1. Plug your SD card into the Raspberry Pi and either connect your monitor or SSH into it over Ethernet.
+2. Update your system by typing:
+`sudo apt-get update`
+`sudo apt-get upgrade`
+3. 
 
 ## Step 3
+
+## Step 3.5 Port Forwarding
 
 Clone this repository into /var/www/html/doorbell
 
